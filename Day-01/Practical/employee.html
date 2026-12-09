@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration Form</title>
+</head>
+<body>
+
+    <h1 align="center">Employee Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Employee Name:</label>
+            <input type="text" name="empname" placeholder="Enter Name" required>
+            <br><br>
+
+            <label>Employee ID:</label>
+            <input type="text" name="empid" placeholder="Enter Employee ID" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter Email">
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile" placeholder="Enter Mobile Number">
+            <br><br>
+
+            <label>Address:</label>
+            <textarea name="address" rows="4" cols="30"></textarea>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Job Details</legend>
+
+            <label>Department:</label>
+            <select name="department">
+                <option>Select Department</option>
+                <option>IT</option>
+                <option>HR</option>
+                <option>Finance</option>
+                <option>Marketing</option>
+                <option>Sales</option>
+            </select>
+            <br><br>
+
+            <label>Designation:</label>
+            <input type="text" name="designation">
+            <br><br>
+
+            <label>Date of Joining:</label>
+            <input type="date" name="joining">
+            <br><br>
+
+            <label>Employment Type:</label>
+            <input type="radio" name="type" value="Permanent"> Permanent
+            <input type="radio" name="type" value="Contract"> Contract
+            <br><br>
+
+            <label>Upload Photo:</label>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
+
+
